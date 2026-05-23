@@ -1,0 +1,208 @@
+﻿@model List<SistemaReservas.Models.ViewModel.MisReservasViewModel>
+
+@{
+    ViewData["Title"] = "Mis Reservas";
+}
+
+<div class="container mt-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+            <h2 class="fw-bold text-primary">
+                <i class="bi bi-calendar-check-fill"></i>
+                Mis Reservas
+            </h2>
+
+            <p class="text-muted mb-0">
+                Consulta y administra tus reservas
+            </p>
+        </div>
+
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info shadow-sm rounded-4">
+
+            <i class="bi bi-info-circle-fill"></i>
+            No tienes reservas registradas.
+
+        </div>
+    }
+    else
+    {
+        <div class="row">
+
+            @foreach (var reserva in Model)
+            {
+                <div class="col-md-6 mb-4">
+
+                    <div class="card border-0 shadow-lg rounded-4 h-100">
+
+                        <div class="card-body p-4">
+
+                            <!-- HEADER -->
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <h4 class="fw-bold text-primary mb-0">
+                                    <i class="bi bi-ticket-detailed-fill"></i>
+                                    Reserva #@reserva.IdReserva
+                                </h4>
+
+                                <span class="badge @(reserva.Estado == "Cancelada"
+                                                              ? "bg-danger"
+                                                              : reserva.Estado == "Pendiente"
+                                                                  ? "bg-warning text-dark"
+                                                                  : "bg-success") px-3 py-2">
+
+                                    @reserva.Estado
+                                </span>
+
+                            </div>
+
+                            <hr />
+
+                            <!-- FECHAS -->
+                            <div class="row">
+
+                                <div class="col-6">
+                                    <p class="mb-2">
+                                        <i class="bi bi-calendar-event-fill text-success"></i>
+                                        <strong>Inicio:</strong><br />
+
+                                        @reserva.FechaInicio.ToString("dd/MM/yyyy")
+                                                                                  </p>
+                                                                              </div>
+
+                                <div class="col-6">
+                                    <p class="mb-2">
+                                        <i class="bi bi-calendar2-check-fill text-danger"></i>
+                                        <strong>Fin:</strong><br />
+
+                                        @reserva.FechaInicio.ToString("dd/MM/yyyy")
+                            </p>
+                        </div>
+
+                            </div>
+
+                            <!-- PERSONAS -->
+                            <p class="mb-2">
+                                <i class="bi bi-people-fill text-warning"></i>
+                                <strong>Personas:</strong>
+                                @reserva.CantidadPersonas
+                            </p>
+
+                            <!-- TOTAL -->
+                            <p class="fs-4 fw-bold text-success mb-3">
+
+                                $ @reserva.ValorTotal.ToString("N0")
+
+                            </p>
+
+                            <!-- FECHA RESERVA -->
+                            <p class="text-muted small">
+                                <i class="bi bi-clock-history"></i>
+
+                                Reservada el:
+                                @reserva.FechaReserva.ToString("dd/MM/yyyy hh:mm tt")
+                    </p>
+
+                            <!-- DETALLE -->
+                            <div class="mt-4">
+
+                                <h6 class="fw-bold text-secondary">
+                                    <i class="bi bi-list-ul"></i>
+                                    Detalle de la Reserva
+                                </h6>
+
+                        @if (reserva.Detalles != null && reserva.Detalles.Any())
+                                {
+                                    @foreach (var detalle in reserva.Detalles)
+                                    {
+                                        <div class="border rounded-3 p-3 mb-2 bg-light">
+
+                                            <p class="mb-1">
+                                                <strong>Alojamiento:</strong>
+                                                #@detalle.IdAlojamiento
+                                            </p>
+
+                                            <p class="mb-1">
+                                                <strong>Noches:</strong>
+                                                @detalle.CantidadNoches
+                                            </p>
+
+                                            <p class="mb-1">
+                                                <strong>Valor por noche:</strong>
+                                                $ @detalle.ValorNoche.ToString("N0")
+                                            </p>
+
+                                            <p class="mb-0 fw-bold text-success">
+                                                Subtotal:
+                                                $ @detalle.ValorSubtotal.ToString("N0")
+                                            </p>
+
+                                        </div>
+                                    }
+                                }
+                                else
+                                {
+                                    <div class="alert alert-secondary mb-0">
+                                        No hay detalles disponibles.
+                                    </div>
+                                }
+
+                            </div>
+
+                        </div>
+
+                        <!-- FOOTER -->
+                        <div class="card-footer bg-white border-0 p-3">
+
+                            <div class="d-flex gap-2">
+
+                                <!-- EDITAR -->
+                                <a asp-action="Editar"
+                                   asp-route-id="@reserva.IdReserva"
+                                   class="btn btn-outline-primary flex-fill rounded-3">
+
+                                    <i class="bi bi-pencil-fill"></i>
+                                    Modificar
+
+                                </a>
+
+                                <!-- CANCELAR -->
+                                @if (reserva.Estado != "Cancelada")
+                                {
+                                    <form asp-action="Cancelar"
+                                          method="post"
+                                          class="flex-fill">
+
+                                        <input type="hidden"
+                                               name="id"
+                                               value="@reserva.IdReserva" />
+
+                                        <button type="submit"
+                                                class="btn btn-outline-danger w-100 rounded-3">
+
+                                            <i class="bi bi-trash-fill"></i>
+                                            Cancelar
+
+                                        </button>
+
+                                    </form>
+                                }
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+    }
+
+</div>

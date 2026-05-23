@@ -1,0 +1,118 @@
+﻿@model List<SistemaReservas.Models.ViewModel.AdministrarReservasViewModel>
+
+@{
+    ViewData["Title"] = "Administrar Reservas";
+}
+
+<div class="container mt-5">
+
+    <div class="mb-4">
+
+        <h2 class="fw-bold text-primary">
+            <i class="bi bi-calendar-check-fill"></i>
+            Administración de Reservas
+        </h2>
+
+        <p class="text-muted">
+            Consulta todas las reservas realizadas por los usuarios
+        </p>
+
+    </div>
+
+    <div class="card shadow-lg border-0 rounded-4">
+
+        <div class="card-body p-4">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-primary">
+
+                        <tr>
+
+                            <th># Reserva</th>
+                            <th>Usuario</th>
+                            <th>Correo</th>
+                            <th>Inicio</th>
+                            <th>Fin</th>
+                            <th>Personas</th>
+                            <th>Total</th>
+                            <th>Estado</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+
+                                <td>
+                                    <span class="fw-bold text-primary">
+                                        #@item.IdReserva
+                                    </span>
+                                </td>
+
+                                <td>
+                                    @item.NombreUsuario
+                                </td>
+
+                                <td>
+                                    @item.Email
+                                </td>
+
+                                <td>
+                                    @(item.FechaInicio.HasValue
+                                                                    ? item.FechaInicio.Value.ToString("dd/MM/yyyy")
+                                                                    : "")
+                                                                     </td>
+
+                                <td>
+                                    @(item.FechaFin.HasValue
+                                                                    ? item.FechaFin.Value.ToString("dd/MM/yyyy")
+                                                                    : "")
+                            </td>
+
+                                <td>
+                                    @item.CantidadPersonas
+                                </td>
+
+                                <td class="fw-bold text-success">
+
+                                    $ @(item.ValorTotal.HasValue
+                                                                    ? item.ValorTotal.Value.ToString("N0")
+                                                                    : "0")
+
+                            </td>
+
+                                <td>
+
+                                    <span class="badge px-3 py-2
+        @(item.Estado == "CONFIRMADA" ? "bg-success" :
+                                                item.Estado == "PENDIENTE" ? "bg-warning text-dark" :
+                                                item.Estado == "CANCELADA" ? "bg-danger" :
+                                                "bg-secondary")">
+
+                                    @item.Estado
+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+                                                }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

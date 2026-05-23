@@ -1,0 +1,245 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- HERO SECTION -->
+<div class="container-fluid bg-primary text-white py-5 mb-5">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <h1 class="display-3 fw-bold">
+                    Sistema de Reservas
+                </h1>
+
+                <p class="lead mt-4">
+                    Reserva las mejores sedes recreativas y apartamentos turísticos
+                    de forma rápida, segura y sencilla.
+                </p>
+
+                <div class="mt-4">
+
+                    <a asp-controller="Reservas"
+                       asp-action="Index"
+                       class="btn btn-light btn-lg me-3 shadow">
+
+                        <i class="bi bi-calendar-check-fill"></i>
+                        Reservar Ahora
+
+                    </a>
+
+                  @*   <a asp-controller="Usuarios"
+                       asp-action="Registro"
+                       class="btn btn-outline-light btn-lg">
+
+                        <i class="bi bi-person-plus-fill"></i>
+                        Registrarse
+
+                    </a> *@
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 text-center">
+
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                     class="img-fluid rounded-4 shadow-lg"
+                     style="max-height: 400px; object-fit: cover;" />
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- CARDS -->
+<div class="container">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">
+            Destinos Disponibles
+        </h2>
+
+        <p class="text-muted">
+            Descubre nuestras sedes recreativas y apartamentos
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <!-- VILLETA -->
+        <div class="col-md-4">
+
+            <div class="card shadow border-0 rounded-4 h-100">
+
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+                     class="card-img-top rounded-top-4"
+                     style="height: 250px; object-fit: cover;" />
+
+                <div class="card-body">
+
+                    <h4 class="fw-bold">
+                        Villeta
+                    </h4>
+
+                    <p class="text-muted">
+                        Disfruta de un ambiente relajante con piscina,
+                        habitaciones cómodas y zonas verdes.
+                    </p>
+
+                    <span class="badge bg-success p-2">
+                        Disponible
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SANTA MARTA -->
+        <div class="col-md-4">
+
+            <div class="card shadow border-0 rounded-4 h-100">
+
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+                     class="card-img-top rounded-top-4"
+                     style="height: 250px; object-fit: cover;" />
+
+                <div class="card-body">
+
+                    <h4 class="fw-bold">
+                        Santa Marta
+                    </h4>
+
+                    <p class="text-muted">
+                        Apartamentos turísticos cerca al mar
+                        para disfrutar con toda la familia.
+                    </p>
+
+                    <span class="badge bg-warning text-dark p-2">
+                        Alta Demanda
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ANTIOQUIA -->
+        <div class="col-md-4">
+
+            <div class="card shadow border-0 rounded-4 h-100">
+
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+                     class="card-img-top rounded-top-4"
+                     style="height: 250px; object-fit: cover;" />
+
+                <div class="card-body">
+
+                    <h4 class="fw-bold">
+                        Santa Fe de Antioquia
+                    </h4>
+
+                    <p class="text-muted">
+                        Vive experiencias únicas con excelente
+                        clima y hospedajes premium.
+                    </p>
+
+                    <span class="badge bg-primary p-2">
+                        Recomendado
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FEATURES -->
+<div class="container-fluid bg-light py-5 mt-5">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-md-4 mb-4">
+
+                <div class="p-4">
+
+                    <i class="bi bi-calendar2-check display-3 text-primary"></i>
+
+                    <h4 class="mt-3 fw-bold">
+                        Reservas Rápidas
+                    </h4>
+
+                    <p class="text-muted">
+                        Consulta disponibilidad y reserva en segundos.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="p-4">
+
+                    <i class="bi bi-credit-card-2-front display-3 text-success"></i>
+
+                    <h4 class="mt-3 fw-bold">
+                        Pagos Seguros
+                    </h4>
+
+                    <p class="text-muted">
+                        Plataforma segura para pagos en línea.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="p-4">
+
+                    <i class="bi bi-stars display-3 text-warning"></i>
+
+                    <h4 class="mt-3 fw-bold">
+                        Experiencias Únicas
+                    </h4>
+
+                    <p class="text-muted">
+                        Hospedajes cómodos y excelentes instalaciones.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="container py-4">
+
+    <div class="text-center text-muted">
+
+
+    </div>
+
+</div>

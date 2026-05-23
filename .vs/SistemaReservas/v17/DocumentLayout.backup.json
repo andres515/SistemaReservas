@@ -1,0 +1,683 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desarrollo\\SistemaReservas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\usuarios\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\usuarios\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\dao\\alojamientosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\dao\\alojamientosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\reservas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\reservas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\viewmodel\\confirmarreservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\viewmodel\\confirmarreservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\reservas\\administrarreservas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\reservas\\administrarreservas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\dao\\ialojamientosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\dao\\ialojamientosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\viewmodel\\habitaciondisponibleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\viewmodel\\habitaciondisponibleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\reservas\\misreservas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\reservas\\misreservas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\viewmodel\\administrarreservasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\viewmodel\\administrarreservasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\viewmodel\\reservafiltroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\viewmodel\\reservafiltroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\alojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\alojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\bloqueoalojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\bloqueoalojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\tarifa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\tarifa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\habitacionesalojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\habitacionesalojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\sede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\sede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\usuarios\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\usuarios\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\shared\\_linkslogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\shared\\_linkslogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\usuarios\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\usuarios\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\usuarios\\recuperarpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\usuarios\\recuperarpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\viewmodel\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\viewmodel\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\servicios\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\servicios\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\smtp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\smtp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\usuarios\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\usuarios\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\servicios\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\servicios\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\viewmodel\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\viewmodel\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\models\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\models\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|c:\\desarrollo\\sistemareservas\\sistemareservas\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C886D0C-22FE-4C97-9066-67817BA2923D}|SistemaReservas\\SistemaReservas.csproj|solutionrelative:sistemareservas\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Migrations\\20260521195114_TarifasAlojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SistemaReservas\\Migrations\\20260521195114_TarifasAlojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConfirmarReservaViewModel.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\ConfirmarReservaViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\ViewModel\\ConfirmarReservaViewModel.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\ConfirmarReservaViewModel.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\ViewModel\\ConfirmarReservaViewModel.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T23:05:04.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\User.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\User.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T23:04:00.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdministrarReservas.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\AdministrarReservas.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Reservas\\AdministrarReservas.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\AdministrarReservas.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Reservas\\AdministrarReservas.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAADEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T22:52:17.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\Crear.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Reservas\\Crear.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\Crear.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Reservas\\Crear.cshtml",
+              "ViewState": "AgIAAFsBAAAAAAAAAAAkwHQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T21:25:58.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlojamientosDao.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Dao\\AlojamientosDao.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Dao\\AlojamientosDao.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Dao\\AlojamientosDao.cs",
+              "RelativeToolTip": "SistemaReservas\\Dao\\AlojamientosDao.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAgwIoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:51:45.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReservasController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Controllers\\ReservasController.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Controllers\\ReservasController.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Controllers\\ReservasController.cs",
+              "RelativeToolTip": "SistemaReservas\\Controllers\\ReservasController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:29:10.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\Login.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Usuarios\\Login.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\Login.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Usuarios\\Login.cshtml",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAkwA8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T13:57:45.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAlojamientosDao.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Dao\\IAlojamientosDao.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Dao\\IAlojamientosDao.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Dao\\IAlojamientosDao.cs",
+              "RelativeToolTip": "SistemaReservas\\Dao\\IAlojamientosDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:32:37.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Reservas\\Index.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\Index.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Reservas\\Index.cshtml",
+              "ViewState": "AgIAACMBAAAAAAAAAAAUwDcBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T18:18:54.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HabitacionDisponibleViewModel.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\HabitacionDisponibleViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\ViewModel\\HabitacionDisponibleViewModel.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\HabitacionDisponibleViewModel.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\ViewModel\\HabitacionDisponibleViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:15:59.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdministrarReservasViewModel.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\AdministrarReservasViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\ViewModel\\AdministrarReservasViewModel.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\AdministrarReservasViewModel.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\ViewModel\\AdministrarReservasViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:58:06.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MisReservas.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\MisReservas.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Reservas\\MisReservas.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Reservas\\MisReservas.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Reservas\\MisReservas.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAArwGcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T14:40:19.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReservaFiltroViewModel.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\ReservaFiltroViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\ViewModel\\ReservaFiltroViewModel.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\ReservaFiltroViewModel.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\ViewModel\\ReservaFiltroViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T18:38:01.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Alojamiento.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\Alojamiento.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\Alojamiento.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\Alojamiento.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\Alojamiento.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T17:16:33.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BloqueoAlojamiento.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\BloqueoAlojamiento.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\BloqueoAlojamiento.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\BloqueoAlojamiento.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\BloqueoAlojamiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:04:37.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Tarifa.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\Tarifa.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\Tarifa.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\Tarifa.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\Tarifa.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAA5wFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:03:58.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HabitacionesAlojamiento.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\HabitacionesAlojamiento.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\HabitacionesAlojamiento.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\HabitacionesAlojamiento.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\HabitacionesAlojamiento.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:02:58.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Sede.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\Sede.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\Sede.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\Sede.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\Sede.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvyAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:01:11.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_layout.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\_layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Usuarios\\_layout.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\_layout.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Usuarios\\_layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T14:54:19.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Program.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Program.cs",
+              "RelativeToolTip": "SistemaReservas\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T20:46:31.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Usuarios\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\ResetPassword.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Usuarios\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T14:00:32.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "SistemaReservas\\appsettings.Development.json",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\appsettings.Development.json",
+              "RelativeToolTip": "SistemaReservas\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T13:26:27.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T20:49:37.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RecuperarPassword.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\RecuperarPassword.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Usuarios\\RecuperarPassword.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\RecuperarPassword.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Usuarios\\RecuperarPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T14:00:07.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T12:37:10.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_LinksLogin.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Shared\\_LinksLogin.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Shared\\_LinksLogin.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Shared\\_LinksLogin.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Shared\\_LinksLogin.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAkwHQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T21:02:09.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResetPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\ResetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\ViewModel\\ResetPasswordViewModel.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\ResetPasswordViewModel.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\ViewModel\\ResetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T13:53:36.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Servicios\\EmailService.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Servicios\\EmailService.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Servicios\\EmailService.cs",
+              "RelativeToolTip": "SistemaReservas\\Servicios\\EmailService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T13:30:00.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SMTP.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\SMTP.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\SMTP.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\SMTP.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\SMTP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T13:27:49.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "SistemaReservas\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAgwNcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T20:51:06.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\appsettings.json",
+              "RelativeDocumentMoniker": "SistemaReservas\\appsettings.json",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\appsettings.json",
+              "RelativeToolTip": "SistemaReservas\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T13:26:16.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Registro.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\Registro.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Usuarios\\Registro.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Usuarios\\Registro.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Usuarios\\Registro.cshtml",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAkwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T21:06:31.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Constantes.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Servicios\\Constantes.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Servicios\\Constantes.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Servicios\\Constantes.cs",
+              "RelativeToolTip": "SistemaReservas\\Servicios\\Constantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T21:06:16.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RegistroViewModel.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\RegistroViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\ViewModel\\RegistroViewModel.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\RegistroViewModel.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\ViewModel\\RegistroViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T21:04:42.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T21:01:51.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T21:01:49.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "SistemaReservas\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "SistemaReservas\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T20:49:26.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Models\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Models\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "SistemaReservas\\Models\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T20:48:56.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20260521195114_TarifasAlojamiento.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Migrations\\20260521195114_TarifasAlojamiento.cs",
+              "RelativeDocumentMoniker": "SistemaReservas\\Migrations\\20260521195114_TarifasAlojamiento.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaReservas\\SistemaReservas\\Migrations\\20260521195114_TarifasAlojamiento.cs",
+              "RelativeToolTip": "SistemaReservas\\Migrations\\20260521195114_TarifasAlojamiento.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:51:14.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

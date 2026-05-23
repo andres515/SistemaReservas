@@ -1,0 +1,191 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Sistema Reservas</title>
+
+    <script type="importmap"></script>
+
+    <!-- BOOTSTRAP -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/SistemaReservas.styles.css" asp-append-version="true" />
+
+    <!-- ICONS -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body class="bg-light">
+
+    <!-- NAVBAR -->
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm py-3">
+
+            <div class="container">
+
+                <!-- LOGO -->
+                <a class="navbar-brand fw-bold fs-3"
+                   asp-area=""
+                   asp-controller="Home"
+                   asp-action="Index">
+
+                    <i class="bi bi-buildings-fill me-2"></i>
+                    Sistema Reservas
+
+                </a>
+
+                <!-- MOBILE BUTTON -->
+                <button class="navbar-toggler border-0 shadow-none"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <!-- MENU -->
+                <div class="collapse navbar-collapse"
+                     id="navbarContent">
+
+                    <!-- LEFT MENU -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-4">
+
+                        <!-- HOME -->
+                        <li class="nav-item me-2">
+
+                            <a class="nav-link active fw-semibold px-3 rounded-3"
+                               asp-area=""
+                               asp-controller="Home"
+                               asp-action="Index">
+
+                                <i class="bi bi-house-door-fill me-1"></i>
+                                Inicio
+
+                            </a>
+
+                        </li>
+
+                        <!-- RESERVAS -->
+                        <li class="nav-item me-2">
+
+                            <a class="nav-link fw-semibold px-3 rounded-3"
+                               asp-controller="Reservas"
+                               asp-action="Index">
+
+                                <i class="bi bi-calendar-check-fill me-1"></i>
+                                Reservas
+
+                            </a>
+
+                        </li>
+
+                        <!-- ADMIN -->
+                        @if (User.IsInRole(Constantes.RolAdmin))
+                        {
+                            <li class="nav-item dropdown">
+
+                                <a class="nav-link dropdown-toggle fw-semibold px-3 rounded-3"
+                                   href="#"
+                                   role="button"
+                                   data-bs-toggle="dropdown">
+
+                                    <i class="bi bi-shield-lock-fill me-1"></i>
+                                    Administración
+
+                                </a>
+
+                                <ul class="dropdown-menu shadow border-0 rounded-4">
+
+                                    <li>
+
+                                        <a class="dropdown-item py-2"
+                                           asp-controller="Usuarios"
+                                           asp-action="Listado">
+
+                                            <i class="bi bi-people-fill me-2"></i>
+                                            Usuarios
+
+                                        </a>
+
+                                    </li>
+
+                                    <li>
+
+                                        <a class="dropdown-item py-2"
+                                           asp-controller="Reservas"
+                                           asp-action="AdministrarReservas">
+
+                                            <i class="bi bi-calendar-check-fill me-2"></i>
+                                            Administrar Reservas
+
+                                        </a>
+
+
+                                    </li>
+
+                                 
+
+                                </ul>
+
+                            </li>
+                        }
+
+                    </ul>
+
+                    <!-- RIGHT -->
+                    <div class="d-flex align-items-center">
+
+                        <partial name="_LinksLogin" />
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENT -->
+    <div class="container py-4">
+
+        <main role="main">
+            @RenderBody()
+        </main>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-top py-3 mt-5 shadow-sm">
+
+        <div class="container text-center">
+
+            <span class="text-muted">
+                © 2026 Sistema Reservas - Fondo XYZ
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

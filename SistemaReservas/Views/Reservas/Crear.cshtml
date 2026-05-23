@@ -1,0 +1,373 @@
+﻿@model SistemaReservas.Models.ViewModel.ConfirmarReservaViewModel
+
+@{
+    ViewData["Title"] = "Confirmar Reserva";
+}
+
+<!-- HERO -->
+<div class="container-fluid bg-primary text-white py-5 mb-5 shadow">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-7">
+
+                <h1 class="display-4 fw-bold">
+                    Confirma Tu Reserva
+                </h1>
+
+                <p class="lead mt-3">
+                    Estás a un paso de disfrutar tu experiencia turística.
+                    Verifica los datos de tu reserva y realiza el pago seguro.
+                </p>
+
+            </div>
+
+            <div class="col-md-5 text-center">
+
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+                     class="img-fluid rounded-4 shadow-lg"
+                     style="max-height:320px; object-fit:cover;" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container mb-5">
+
+    <div class="row g-4">
+
+        <!-- INFORMACIÓN USUARIO -->
+        <div class="col-lg-8">
+
+            <div class="card border-0 shadow-lg rounded-4">
+
+                <div class="card-header bg-white border-0 p-4">
+
+                    <h3 class="fw-bold text-primary mb-0">
+                        <i class="bi bi-person-fill"></i>
+                        Información del Asociado
+                    </h3>
+
+                </div>
+
+                <div class="card-body p-4">
+
+                    <form asp-action="ConfirmarPago" method="post">
+
+                        <!-- HIDDEN INPUTS -->
+                        <input type="hidden" asp-for="IdSede" />
+                        <input type="hidden" asp-for="AlojamientoId" />
+                        <input type="hidden" asp-for="CantidadHabitaciones" />
+                        <input type="hidden" asp-for="FechaInicio" />
+                        <input type="hidden" asp-for="FechaFin" />
+                        <input type="hidden" asp-for="NumeroPersonas" />
+                        <input type="hidden" asp-for="Subtotal" />
+                        <input type="hidden" asp-for="Impuestos" />
+                        <input type="hidden" asp-for="Total" />
+                        <input type="hidden" asp-for="TotalNoches" />
+                        <input type="hidden" asp-for="NombreAlojamiento" />
+                        <input type="hidden" asp-for="NombreSede" />
+                        <input type="hidden" asp-for="NombreCompleto" />
+                        <input type="hidden" asp-for="Correo" />
+
+                        <!-- DATOS USUARIO -->
+                        <div class="mb-4">
+
+                            <h5 class="text-muted mb-1">
+                                Nombre Completo
+                            </h5>
+
+                            <h3 class="fw-bold mb-4">
+                                @Model.NombreCompleto
+                            </h3>
+
+                            <h5 class="text-muted mb-1">
+                                Correo Electrónico
+                            </h5>
+
+                            <h3 class="fw-bold">
+                                @Model.Correo
+                            </h3>
+
+                        </div>
+
+                        <!-- MÉTODO PAGO -->
+                        <div class="mt-5">
+
+                            <h4 class="fw-bold text-primary mb-4">
+                                <i class="bi bi-credit-card-fill"></i>
+                                Método de Pago
+                            </h4>
+
+                            <div class="row g-3">
+
+                                <!-- TARJETA -->
+                                <div class="col-md-4">
+
+                                    <div class="card border-primary shadow-sm rounded-4 h-100">
+
+                                        <div class="card-body text-center">
+
+                                            <input type="radio"
+                                                   asp-for="MetodoPago"
+                                                   value="Tarjeta"
+                                                   class="form-check-input mb-3" />
+
+                                            <i class="bi bi-credit-card-2-front-fill text-primary fs-1"></i>
+
+                                            <h5 class="fw-bold mt-3">
+                                                Tarjeta
+                                            </h5>
+
+                                            <p class="text-muted small">
+                                                Visa, MasterCard
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- PSE -->
+                                <div class="col-md-4">
+
+                                    <div class="card border-success shadow-sm rounded-4 h-100">
+
+                                        <div class="card-body text-center">
+
+                                            <input type="radio"
+                                                   asp-for="MetodoPago"
+                                                   value="PSE"
+                                                   class="form-check-input mb-3" />
+
+                                            <i class="bi bi-bank text-success fs-1"></i>
+
+                                            <h5 class="fw-bold mt-3">
+                                                PSE
+                                            </h5>
+
+                                            <p class="text-muted small">
+                                                Pago seguro bancario
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- NEQUI -->
+                                <div class="col-md-4">
+
+                                    <div class="card border-warning shadow-sm rounded-4 h-100">
+
+                                        <div class="card-body text-center">
+
+                                            <input type="radio"
+                                                   asp-for="MetodoPago"
+                                                   value="Nequi"
+                                                   class="form-check-input mb-3" />
+
+                                            <i class="bi bi-phone-fill text-warning fs-1"></i>
+
+                                            <h5 class="fw-bold mt-3">
+                                                Nequi
+                                            </h5>
+
+                                            <p class="text-muted small">
+                                                Transferencia inmediata
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- BOTONES -->
+                        <div class="d-flex justify-content-between mt-5">
+
+                            <a asp-action="Index"
+                               class="btn btn-outline-secondary btn-lg rounded-3 px-4">
+
+                                <i class="bi bi-arrow-left"></i>
+                                Volver
+
+                            </a>
+
+                            <button type="submit"
+                                    class="btn btn-success btn-lg rounded-3 px-5 shadow">
+
+                                <i class="bi bi-check-circle-fill"></i>
+                                Confirmar y Pagar
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RESUMEN -->
+        <div class="col-lg-4">
+
+            <div class="card border-0 shadow-lg rounded-4 sticky-top"
+                 style="top:20px;">
+
+                <div class="card-header bg-success text-white border-0 p-4 rounded-top-4">
+
+                    <h4 class="fw-bold mb-0">
+                        <i class="bi bi-receipt"></i>
+                        Resumen Reserva
+                    </h4>
+
+                </div>
+
+                <div class="card-body p-4">
+
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                         class="img-fluid rounded-4 mb-4 shadow-sm"
+                         style="height:220px; width:100%; object-fit:cover;" />
+
+                    <h4 class="fw-bold text-primary">
+                        @Model.NombreAlojamiento
+                    </h4>
+
+                    <p class="text-muted mb-4">
+                        @Model.NombreSede
+                    </p>
+
+                    <hr />
+
+                    <div class="mb-3">
+
+                        <div class="d-flex justify-content-between mb-2">
+
+                            <span>
+                                <i class="bi bi-calendar-event"></i>
+                                Ingreso
+                            </span>
+
+                            <strong>
+                                @Model.FechaInicio.ToString("dd/MM/yyyy")
+                            </strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-2">
+
+                            <span>
+                                <i class="bi bi-calendar-check"></i>
+                                Salida
+                            </span>
+
+                            <strong>
+                                @Model.FechaFin.ToString("dd/MM/yyyy")
+                            </strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-2">
+
+                            <span>
+                                <i class="bi bi-moon-stars-fill"></i>
+                                Noches
+                            </span>
+
+                            <strong>
+                                @Model.TotalNoches
+                            </strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-2">
+
+                            <span>
+                                <i class="bi bi-people-fill"></i>
+                                Personas
+                            </span>
+
+                            <strong>
+                                @Model.NumeroPersonas
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <hr />
+
+                    <div class="mb-3">
+
+                        <div class="d-flex justify-content-between mb-2">
+
+                            <span>Subtotal</span>
+
+                            <strong>
+                                @Model.Subtotal.ToString("C")
+                            </strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-2">
+
+                            <span>Impuestos</span>
+
+                            <strong>
+                                @Model.Impuestos.ToString("C")
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <hr />
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <h4 class="fw-bold mb-0">
+                            Total
+                        </h4>
+
+                        <h3 class="fw-bold text-success mb-0">
+                            @Model.Total.ToString("C")
+                        </h3>
+
+                    </div>
+
+                    <div class="alert alert-light border mt-4 rounded-4">
+
+                        <i class="bi bi-shield-lock-fill text-success"></i>
+                        Pago 100% seguro y protegido.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

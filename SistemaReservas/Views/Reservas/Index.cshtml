@@ -1,0 +1,350 @@
+﻿@model SistemaReservas.Models.ViewModel.ReservaFiltroViewModel
+
+@{
+    ViewData["Title"] = "Reservas";
+}
+
+<!-- HERO -->
+<div class="container-fluid bg-primary text-white py-5 rounded-4 shadow mb-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <h1 class="display-4 fw-bold">
+                    Reserva Tu Próxima Experiencia
+                </h1>
+
+                <p class="lead mt-3">
+                    Consulta disponibilidad, tarifas y realiza reservas
+                    en nuestras sedes recreativas y apartamentos turísticos.
+                </p>
+
+            </div>
+
+            <div class="col-md-6 text-center">
+
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+                     class="img-fluid rounded-4 shadow-lg"
+                     style="max-height:350px; object-fit:cover;" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FORMULARIO -->
+<div class="container">
+
+    <div class="card border-0 shadow-lg rounded-4 mb-5">
+
+        <div class="card-header bg-white border-0 p-4">
+
+            <h3 class="fw-bold text-primary mb-0">
+                <i class="bi bi-search"></i>
+                Buscar Disponibilidad
+            </h3>
+
+        </div>
+
+        <div class="card-body p-4">
+
+            <form asp-action="Index" method="post">
+
+                <div class="row g-4">
+
+                    <!-- FECHA INGRESO -->
+                    <div class="col-md-4">
+
+                        <label asp-for="FechaInicio"
+                               class="form-label fw-semibold">
+
+                            Fecha Ingreso
+
+                        </label>
+
+                        <input asp-for="FechaInicio"
+                               type="date"
+                               required
+                               value="@(Model.FechaInicio?.ToString("yyyy-MM-dd")
+                                                                       ?? DateTime.Now.ToString("yyyy-MM-dd"))"
+                               class="form-control form-control-lg rounded-3" />
+
+                        <span asp-validation-for="FechaInicio"
+                              class="text-danger"></span>
+
+                    </div>
+
+                    <!-- FECHA SALIDA -->
+                    <div class="col-md-4">
+
+                        <label asp-for="FechaFin"
+                               class="form-label fw-semibold">
+
+                            Fecha Salida
+
+                        </label>
+
+                        <input asp-for="FechaFin"
+                               type="date"
+                               required
+                               value="@(Model.FechaFin?.ToString("yyyy-MM-dd")
+                                                                       ?? DateTime.Now.AddDays(1).ToString("yyyy-MM-dd"))"
+                               class="form-control form-control-lg rounded-3" />
+
+                        <span asp-validation-for="FechaFin"
+                              class="text-danger"></span>
+
+                    </div>
+
+                    <!-- PERSONAS -->
+                    <div class="col-md-4">
+
+                        <label asp-for="NumeroPersonas"
+                               class="form-label fw-semibold">
+
+                            Número de Personas
+
+                        </label>
+
+                        <input asp-for="NumeroPersonas"
+                               type="number"
+                               min="1"
+                               required
+                               class="form-control form-control-lg rounded-3"
+                               placeholder="Cantidad de personas" />
+
+                        <span asp-validation-for="NumeroPersonas"
+                              class="text-danger"></span>
+
+                    </div>
+
+                </div>
+
+                <!-- BUTTON -->
+                <div class="mt-4 text-end">
+
+                    <button type="submit"
+                            class="btn btn-primary btn-lg px-5 rounded-3 shadow">
+
+                        <i class="bi bi-search"></i>
+                        Consultar Disponibilidad
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- RESULTADOS -->
+@if (Model.Resultados != null && Model.Resultados.Any())
+{
+    <div class="container mb-5">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+
+            <div>
+
+                <h2 class="fw-bold text-primary">
+                    Alojamientos Disponibles
+                </h2>
+
+                <p class="text-muted mb-0">
+                    Se encontraron @Model.Resultados.Count resultados disponibles
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="row g-4">
+
+            @foreach (var item in Model.Resultados)
+            {
+                <div class="col-md-4">
+
+                    <div class="card border-0 shadow-lg rounded-4 h-100">
+
+                        <div class="card-body p-4">
+
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+
+                                <div>
+
+                                    <h4 class="fw-bold text-primary mb-1">
+                                        @item.NombreAlojamiento
+                                    </h4>
+
+                                    <span class="badge bg-primary">
+                                        @item.NombreTipoAlojamiento
+                                    </span>
+
+                                </div>
+
+                                <i class="bi bi-house-check-fill text-success fs-2"></i>
+
+                            </div>
+
+                            <hr />
+
+                            <div class="mb-3">
+
+                                <p class="mb-2">
+                                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                                    <strong>Sede:</strong> @item.NombreSede
+                                </p>
+
+                                <p class="mb-2">
+                                    <i class="bi bi-building"></i>
+                                    <strong>Habitaciones:</strong>
+                                    @item.CantidadHabitaciones
+                                </p>
+
+                                <p class="mb-2">
+                                    <i class="bi bi-people-fill"></i>
+                                    <strong>Capacidad:</strong>
+                                    @item.CapacidadMaxima personas
+                                </p>
+
+                                <p class="mb-2">
+                                    <i class="bi bi-house-heart-fill text-warning"></i>
+                                    <strong>Capacidad mínima:</strong>
+                                    @item.CapacidadMinima personas
+                                </p>
+
+                                <p class="mb-2">
+                                    <i class="bi bi-card-text text-secondary"></i>
+                                    <strong>Descripción:</strong>
+                                    @item.Descripcion
+                                </p>
+
+                                <!-- CARACTERISTICAS -->
+                                <div class="mt-3 d-flex flex-wrap gap-2">
+
+                                    @if (item.TieneBano)
+                                    {
+                                        <span class="badge bg-info">
+                                            <i class="bi bi-droplet-fill"></i> Baño
+                                        </span>
+                                    }
+
+                                    @if (item.TieneCocina)
+                                    {
+                                        <span class="badge bg-warning text-dark">
+                                            <i class="bi bi-cup-hot-fill"></i> Cocina
+                                        </span>
+                                    }
+
+                                    @if (item.TieneTV)
+                                    {
+                                        <span class="badge bg-dark">
+                                            <i class="bi bi-tv-fill"></i> TV
+                                        </span>
+                                    }
+
+                                    @if (item.TieneNevera)
+                                    {
+                                        <span class="badge bg-primary">
+                                            <i class="bi bi-snow"></i> Nevera
+                                        </span>
+                                    }
+
+                                    @if (item.TieneTerraza)
+                                    {
+                                        <span class="badge bg-success">
+                                            <i class="bi bi-tree-fill"></i> Terraza
+                                        </span>
+                                    }
+
+                                    @if (item.TieneParqueadero)
+                                    {
+                                        <span class="badge bg-secondary">
+                                            <i class="bi bi-car-front-fill"></i> Parqueadero
+                                        </span>
+                                    }
+
+                                    @if (item.EsNuevo)
+                                    {
+                                        <span class="badge bg-danger">
+                                            <i class="bi bi-stars"></i> Nuevo
+                                        </span>
+                                    }
+
+                                </div>
+                                <h4 class="fw-bold text-success">
+
+                                    $ @item.Tarifa.ToString("N0")
+
+                                </h4>
+
+                                <small class="text-muted">
+                                    Total de la estadía
+                                </small>
+
+                            </div>
+
+                            <div class="d-grid">
+
+                                <a asp-controller="Reservas"
+                                   asp-action="Crear"
+                                   asp-route-alojamientoId="@item.IdAlojamiento"
+                                   asp-route-fechaInicio="@(Model.FechaInicio?.ToString("yyyy-MM-dd"))"
+                                   asp-route-fechaFin="@(Model.FechaFin?.ToString("yyyy-MM-dd"))"
+                                   asp-route-numeroPersonas="@Model.NumeroPersonas"
+                                   class="btn btn-success btn-lg rounded-3 shadow">
+
+                                    <i class="bi bi-calendar-check-fill"></i>
+                                    Reservar Ahora
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+}
+
+<!-- SIN RESULTADOS -->
+@if (Model.Resultados != null && !Model.Resultados.Any())
+{
+    <div class="container mb-5">
+
+        <div class="alert alert-warning shadow rounded-4 p-4">
+
+            <h4 class="fw-bold">
+                <i class="bi bi-exclamation-triangle-fill"></i>
+                No hay disponibilidad
+            </h4>
+
+            <p class="mb-0">
+                No se encontraron alojamientos disponibles para las fechas
+                y número de personas seleccionadas.
+            </p>
+
+        </div>
+
+    </div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

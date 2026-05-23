@@ -1,0 +1,168 @@
+﻿@model RegistroViewModel
+
+@{
+    ViewData["Title"] = "Registro";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-lg border-0 rounded-4">
+
+                <div class="card-header bg-primary text-white text-center rounded-top-4">
+                    <h2 class="mb-0">
+                        <i class="bi bi-person-plus-fill"></i> Crear Cuenta
+                    </h2>
+                </div>
+
+                <div class="card-body p-4">
+
+                    <form asp-action="Registro">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="alert alert-danger">
+                        </div>
+
+                        <!-- NOMBRE -->
+                        <div class="mb-3">
+                            <label asp-for="Nombre" class="form-label fw-semibold">
+                                Nombre
+                            </label>
+
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-person-fill"></i>
+                                </span>
+
+                                <input asp-for="Nombre"
+                                       class="form-control"
+                                       placeholder="Ingrese su nombre" />
+                            </div>
+
+                            <span asp-validation-for="Nombre"
+                                  class="text-danger small">
+                            </span>
+                        </div>
+
+                        <!-- APELLIDO -->
+                        <div class="mb-3">
+                            <label asp-for="Apellido" class="form-label fw-semibold">
+                                Apellido
+                            </label>
+
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-person-badge-fill"></i>
+                                </span>
+
+                                <input asp-for="Apellido"
+                                       class="form-control"
+                                       placeholder="Ingrese su apellido" />
+                            </div>
+
+                            <span asp-validation-for="Apellido"
+                                  class="text-danger small">
+                            </span>
+                        </div>
+
+                        <!-- EMAIL -->
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label fw-semibold">
+                                Correo Electrónico
+                            </label>
+
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-envelope-fill"></i>
+                                </span>
+
+                                <input asp-for="Email"
+                                       class="form-control"
+                                       placeholder="correo@ejemplo.com" />
+                            </div>
+
+                            <span asp-validation-for="Email"
+                                  class="text-danger small">
+                            </span>
+                        </div>
+
+                        <!-- PASSWORD -->
+                        <div class="mb-3">
+                            <label asp-for="Password" class="form-label fw-semibold">
+                                Contraseña
+                            </label>
+
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-lock-fill"></i>
+                                </span>
+
+                                <input asp-for="Password"
+                                       type="password"
+                                       class="form-control"
+                                       placeholder="********" />
+                            </div>
+
+                            <span asp-validation-for="Password"
+                                  class="text-danger small">
+                            </span>
+                        </div>
+
+                        <!-- CONFIRM PASSWORD -->
+                        <div class="mb-4">
+                            <label asp-for="ConfirmPassword"
+                                   class="form-label fw-semibold">
+                                Confirmar Contraseña
+                            </label>
+
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="bi bi-shield-lock-fill"></i>
+                                </span>
+
+                                <input asp-for="ConfirmPassword"
+                                       type="password"
+                                       class="form-control"
+                                       placeholder="********" />
+                            </div>
+
+                            <span asp-validation-for="ConfirmPassword"
+                                  class="text-danger small">
+                            </span>
+                        </div>
+
+                        <!-- BOTÓN -->
+                        <div class="d-grid">
+                            <button type="submit"
+                                    class="btn btn-primary btn-lg rounded-3">
+                                <i class="bi bi-check-circle-fill"></i>
+                                Registrarme
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+                <div class="card-footer text-center bg-light rounded-bottom-4">
+                    <small>
+                        ¿Ya tienes cuenta?
+                        <a asp-action="Login"
+                           class="text-decoration-none fw-bold">
+                            Inicia sesión
+                        </a>
+                    </small>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
